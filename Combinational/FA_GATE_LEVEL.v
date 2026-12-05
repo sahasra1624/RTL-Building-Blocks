@@ -10,4 +10,5 @@ module FA_GATE_LEVEL(
     and(P,A,B);
     and(Q,B,C);
     and(R,C,A);
+    or(Cout,P,Q,R);
 endmodule
