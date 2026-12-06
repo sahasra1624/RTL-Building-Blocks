@@ -9,7 +9,7 @@ FA_USING_HA_STRUCTURAL uut(
         .Cout(Cout)
     );
     initial begin
-    A=0;B=0;C=0; #10;
+    A = 0; B = 0; C =0 ; #10;
     A = 0; B = 0; C = 1; #10;
     A = 0; B = 1; C = 0; #10;
     A = 0; B = 1; C = 1; #10;
